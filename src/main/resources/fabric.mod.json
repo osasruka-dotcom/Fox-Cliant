@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fox_client",
+  "version": "${version}",
+  "name": "FOX CLIENT",
+  "description": "A legitimate client-side utility and visual enhancement mod.",
+  "authors": ["FOX CLIENT Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["lk.foxclient.FoxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
